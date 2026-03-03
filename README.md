@@ -51,7 +51,9 @@ The App does **not** use:
 - Advertising SDKs
 - Social media SDKs
 
-The only third-party framework used is Apple's own **StoreKit** for subscription management.
+The App uses **RevenueCat** (revenuecat.com) for subscription management and purchase    
+  analytics. RevenueCat may collect anonymised purchase event data. See [RevenueCat's Privacy
+   Policy](https://www.revenuecat.com/privacy).
 
 ## 8. Children's Privacy
 
